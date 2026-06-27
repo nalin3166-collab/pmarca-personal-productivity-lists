@@ -1,0 +1,11 @@
+# Private personal productivity list data.
+lists/*.yaml
+lists/*.yml
+
+# Local editor and OS noise.
+.DS_Store
+Thumbs.db
+
+# Python test/runtime noise.
+__pycache__/
+*.pyc
