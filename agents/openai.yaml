@@ -1,0 +1,7 @@
+interface:
+  display_name: "Pmarca Productivity Lists"
+  short_description: "Gatekeep four personal productivity lists."
+  default_prompt: "Use $pmarca-personal-productivity-lists to decide whether this item belongs in To Do, Watch, Later, or Anti-To-Do."
+
+policy:
+  allow_implicit_invocation: true
